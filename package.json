@@ -19,7 +19,7 @@
     "test:ios": "node scripts/test/ios.mjs"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
     "eslint": "^10.14.0",
     "eslint-plugin-obsidianmd": "^0.4.2",
