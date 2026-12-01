@@ -22,7 +22,7 @@
     "@types/node": "^26.6.6",
     "esbuild": "^0.28.2",
     "eslint": "^10.14.0",
-    "eslint-plugin-obsidianmd": "^0.4.2",
+    "eslint-plugin-obsidianmd": "^0.6.0",
     "fake-indexeddb": "^6.2.7",
     "obsidian": "^1.8.7",
     "prettier": "^3.9.10",
